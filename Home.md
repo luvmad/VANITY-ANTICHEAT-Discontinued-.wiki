@@ -1,6 +1,3 @@
-Here's a sample GitHub Wiki entry for your script "VANITY-ANTICHEAT" created by Luvmadison. This will help you provide comprehensive information about the script, its features, configuration, and usage.
-
----
 
 # VANITY-ANTICHEAT
 
